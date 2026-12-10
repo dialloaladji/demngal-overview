@@ -1,7 +1,7 @@
 # Ɗemngal — traduction automatique français → pular de Guinée
 
-Ɗemngal traduit du français vers le **pular du Fouta-Djalon**, la variété peule parlée en
-Guinée (code ISO 639-3 : `fuf`).
+Ɗemngal est un **projet de recherche** en traduction automatique du français vers le **pular
+du Fouta-Djalon**, la variété peule parlée en Guinée (code ISO 639-3 : `fuf`).
 
 **Résultat (novembre 2026)** : sur 300 phrases de test jamais vues, la meilleure méthode de
 Ɗemngal atteint un **chrF de 53,8 sur 100**, contre **32,8** pour un grand modèle de langue
@@ -22,6 +22,18 @@ n'est pas publique.
   du Nigeria (`fuv_Latn`).
 - L'orthographe moderne utilise des lettres spéciales (`ɓ ɗ ƴ ŋ ñ`) et des voyelles longues
   doublées. Un système qui ne les maîtrise pas produit un texte illisible pour un locuteur.
+
+## Un projet de recherche, avec les acteurs du pular
+
+Ɗemngal ne se construit pas seul. Le projet cherche à travailler avec celles et ceux qui font
+vivre le pular écrit :
+
+- des **auteurs et des spécialistes du pular**, dont les ouvrages font référence ;
+- des **universitaires**, en Guinée et à l'étranger, qui ont publié sur la langue ;
+- des **locuteurs**, les seuls à pouvoir dire si une traduction est juste.
+
+Ces échanges sont en cours. Vous travaillez sur le pular et souhaitez contribuer ? Écrivez-nous
+via le profil GitHub de l'auteur du dépôt.
 
 ## Résultats
 
